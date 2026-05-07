@@ -1,0 +1,15 @@
+# Environments
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Database & Logs
+logs/*.log
+*.csv
+prospects/*.csv
+
+# OS generated files
+.DS_Store
+*.bak*
